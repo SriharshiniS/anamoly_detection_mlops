@@ -1,0 +1,23 @@
+artifact_path: file:D:/Harshini/Flask Projects/anomaly_detection_mlops/mlruns/1/models/m-8f93f994ed6f48bc980c7cc43613556e/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.pkl
+    predict_fn: predict
+    python_version: 3.14.3
+  sklearn:
+    code: null
+    pickled_model: model.pkl
+    serialization_format: cloudpickle
+    sklearn_version: 1.8.0
+    skops_trusted_types: null
+mlflow_version: 3.11.1
+model_id: m-8f93f994ed6f48bc980c7cc43613556e
+model_size_bytes: 1106224
+model_uuid: m-8f93f994ed6f48bc980c7cc43613556e
+prompts: null
+run_id: 55d4dd13e9a444ae8e28658841348c68
+utc_time_created: '2026-04-19 06:12:02.359216'
